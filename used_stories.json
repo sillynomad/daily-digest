@@ -1,12 +1,5 @@
 {
   "story_titles": [
-    "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-    "Judges in Israel Suggest Dropping Key Corruption Case Against Netanyahu",
-    "Hungary Threw Open Its Secret Police Files. Let the Finger Pointing Begin.",
-    "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-    "😵 A Blind, Drunk Man With No License Just Drove 150 Miles on the Highway! 🚗",
-    "🪞 A Spiegeltent Is Secretly Hiding on the 14th Floor of a Chicago Building! ✨",
-    "US too focused on Middle East and not pushing Russia hard enough, Zelensky tells BBC",
     "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
     "After Cyberattacks and Bomb Threats Hit Europe, Survivalism Goes Mainstream",
     "German boat dealer suspected of supplying Channel smuggling gangs, BBC finds",
@@ -19,7 +12,14 @@
     "'I'm no longer a UAE official': UN hopeful Lana Nusseibeh tries to shake off Sudan record",
     "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
     "🎸 This Guitar Has 800 Notes — Yes, 800! 🤯",
-    "🌍 Oops! These Countries Got Their Names by Total Accident! 😂"
+    "🌍 Oops! These Countries Got Their Names by Total Accident! 😂",
+    "Argentina's bid to stop Falklands oil drilling rejected",
+    "Ukraine's Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+    "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "Spain's Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+    "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
+    "🐱 NASA's Space Telescopes Just Found a Giant Cosmic Cat in the Stars! 🔭",
+    "🦕 This Buddhist Temple in Thailand Has a Dinosaur Pulpit — and It's the Only One on Earth! 🙏"
   ],
   "quote_authors": [
     "Martin Heidegger",
@@ -44,7 +44,6 @@
     "Coco Chanel"
   ],
   "poem_titles": [
-    "Still I Rise",
     "A man went before a strange God",
     "Still I Rise",
     "Some Eyes Condemn",
@@ -63,10 +62,10 @@
     "A Poison Tree",
     "Sonnet 13",
     "Sonnet 44 - Beloved, thou hast brought me many flowers",
-    "Fragment: The False Laurel and the True"
+    "Fragment: The False Laurel and the True",
+    "Stella's Birthday March 13, 1719"
   ],
   "job_urls": [
-    "kaplansingapore|general manager",
     "michaelpage|general manager sales asia i water technology",
     "standardchartered|managing director standard chartered",
     "dhlsupplychain|general manager transport operations",
@@ -155,6 +154,7 @@
     "rollsroycemotorcarslimited|regional general manager sales regional office",
     "gitlab|director of success architects",
     "suntoryglobalspirits|general manager singapore",
-    "johnsoncontrolsinc|director strategic operations apac"
+    "johnsoncontrolsinc|director strategic operations apac",
+    "coloplast|country manager south east asia"
   ]
 }
