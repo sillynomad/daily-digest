@@ -1,12 +1,5 @@
 {
   "story_titles": [
-    "Spain's Far-Right Era Ended in 1975. Will This Man Change That?",
-    "Plaque by Plaque, Russia Erases the Memory of the Gulag's Horrors",
-    "'I'm no longer a UAE official': UN hopeful Lana Nusseibeh tries to shake off Sudan record",
-    "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
-    "🎸 This Guitar Has 800 Notes — Yes, 800! 🤯",
-    "🌍 Oops! These Countries Got Their Names by Total Accident! 😂",
-    "Argentina's bid to stop Falklands oil drilling rejected",
     "Ukraine's Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
     "Dozens killed in Myanmar military strikes on wedding venue and school",
     "Spain's Election Could Oust Sánchez, a Left-Wing Hero Abroad",
@@ -19,7 +12,14 @@
     "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
     "'I'm no longer a UAE official': UN hopeful Lana Nusseibeh tries to shake off Sudan record",
     "🦶 The Government Just Released Its Bigfoot Files — And They're Wild! 🌲",
-    "🎪 There's a Secret Vintage Dance Hall Hiding on the 14th Floor of a Chicago Building! ✨"
+    "🎪 There's a Secret Vintage Dance Hall Hiding on the 14th Floor of a Chicago Building! ✨",
+    "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+    "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
+    "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+    "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+    "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
+    "🐱 Lost Cat Found Thanks to Tiny AirTag on Its Collar! 📡",
+    "🏙️ Watch Amsterdam Grow From a Tiny Village to a Huge City in 3D! 🗺️"
   ],
   "quote_authors": [
     "Kenneth Burke",
@@ -44,7 +44,6 @@
     "Stephen Jay Gould"
   ],
   "poem_titles": [
-    "Still I Rise",
     "Some Eyes Condemn",
     "Hope is the Thing with Feathers",
     "How Springs Came First",
@@ -63,12 +62,10 @@
     "Sonnet 44 - Beloved, thou hast brought me many flowers",
     "Fragment: The False Laurel and the True",
     "Stella's Birthday March 13, 1719",
-    "Psalm 144 part 3"
+    "Psalm 144 part 3",
+    "Mutability"
   ],
   "job_urls": [
-    "saptaulia|general manager asia pacific",
-    "renpho|country manager asean",
-    "miro|country manager japan",
     "thecocacolacompany|senior director metals packaging apac",
     "boeing|regional director se asia sales initiatives non executive",
     "tallentire|managing director of transformation tallentire",
@@ -155,6 +152,9 @@
     "coloplast|country manager south east asia",
     "temenos|saas commercial director",
     "singaporemastercardasiapacificpteltd|ap regional director digital assets commercialization",
-    "equinix|director commercial management"
+    "equinix|director commercial management",
+    "covergeniusptyltd|head of partnerships china platforms",
+    "kerryconsultingpteltd|regional general manager apac",
+    "unitedoverseasbanklimited|head of transformation united overseas bank"
   ]
 }
