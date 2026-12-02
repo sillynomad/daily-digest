@@ -1,12 +1,5 @@
 {
   "story_titles": [
-    "Ukraine's Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-    "Dozens killed in Myanmar military strikes on wedding venue and school",
-    "Spain's Election Could Oust Sánchez, a Left-Wing Hero Abroad",
-    "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-    "🐱 NASA's Space Telescopes Just Found a Giant Cosmic Cat in the Stars! 🔭",
-    "🦕 This Buddhist Temple in Thailand Has a Dinosaur Pulpit — and It's the Only One on Earth! 🙏",
-    "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
     "What to Know About Rodrigo Duterte's Trial at the I.C.C.",
     "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
     "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
@@ -19,7 +12,14 @@
     "Nvidia's Huang faces national security questions from Congress over alleged China spy",
     "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
     "🐱 Lost Cat Found Thanks to Tiny AirTag on Its Collar! 📡",
-    "🏙️ Watch Amsterdam Grow From a Tiny Village to a Huge City in 3D! 🗺️"
+    "🏙️ Watch Amsterdam Grow From a Tiny Village to a Huge City in 3D! 🗺️",
+    "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+    "Lebanon's Push to Disarm Hezbollah Spills Into Beirut's Streets",
+    "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+    "North Korea and China pledged closer ties in Kim's first state visit",
+    "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+    "🚢 This Dutch Museum Is Entirely Dedicated to Tiny Ships in Bottles! 🍾",
+    "🐱 Disneyland Has Secret Feral Cats — And the Stories About Them Are Wilder Than You Think! 🏰"
   ],
   "quote_authors": [
     "Kenneth Burke",
@@ -44,7 +44,6 @@
     "Stephen Jay Gould"
   ],
   "poem_titles": [
-    "Some Eyes Condemn",
     "Hope is the Thing with Feathers",
     "How Springs Came First",
     "Epitaph. On Sir William Trumbull.",
@@ -63,10 +62,10 @@
     "Fragment: The False Laurel and the True",
     "Stella's Birthday March 13, 1719",
     "Psalm 144 part 3",
-    "Mutability"
+    "Mutability",
+    "Hope is the Thing with Feathers"
   ],
   "job_urls": [
-    "thecocacolacompany|senior director metals packaging apac",
     "boeing|regional director se asia sales initiatives non executive",
     "tallentire|managing director of transformation tallentire",
     "omronhealthcaresingaporepteltd|managing director",
@@ -155,6 +154,7 @@
     "equinix|director commercial management",
     "covergeniusptyltd|head of partnerships china platforms",
     "kerryconsultingpteltd|regional general manager apac",
-    "unitedoverseasbanklimited|head of transformation united overseas bank"
+    "unitedoverseasbanklimited|head of transformation united overseas bank",
+    "americanexpress|vice president general manager global merchant services singapore"
   ]
 }
