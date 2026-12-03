@@ -1,12 +1,5 @@
 {
   "story_titles": [
-    "What to Know About Rodrigo Duterte's Trial at the I.C.C.",
-    "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-    "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-    "'I'm no longer a UAE official': UN hopeful Lana Nusseibeh tries to shake off Sudan record",
-    "🦶 The Government Just Released Its Bigfoot Files — And They're Wild! 🌲",
-    "🎪 There's a Secret Vintage Dance Hall Hiding on the 14th Floor of a Chicago Building! ✨",
-    "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
     "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
     "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
     "Nvidia's Huang faces national security questions from Congress over alleged China spy",
@@ -19,10 +12,16 @@
     "North Korea and China pledged closer ties in Kim's first state visit",
     "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
     "🚢 This Dutch Museum Is Entirely Dedicated to Tiny Ships in Bottles! 🍾",
-    "🐱 Disneyland Has Secret Feral Cats — And the Stories About Them Are Wilder Than You Think! 🏰"
+    "🐱 Disneyland Has Secret Feral Cats — And the Stories About Them Are Wilder Than You Think! 🏰",
+    "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "Winner of Venezuela's 2024 Presidential Vote, Edmundo González, Will Return Home",
+    "Modi Reasserts Grip on Power in India After Months of Struggle",
+    "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+    "🐾 This Sweet Dog Has Fostered Over 40 Kittens — And Loves Every Single One! 🐱",
+    "🪵 One Artist Spent 37 YEARS Building a San Francisco Marble Run Out of 105,000 Toothpicks! 🔮"
   ],
   "quote_authors": [
-    "Kenneth Burke",
     "Gregory Bateson",
     "Carl Sagan",
     "Orson Welles",
@@ -41,10 +40,10 @@
     "Erwin Schrödinger",
     "Søren Kierkegaard",
     "Coco Chanel",
-    "Stephen Jay Gould"
+    "Stephen Jay Gould",
+    "Alfred Korzybski"
   ],
   "poem_titles": [
-    "Hope is the Thing with Feathers",
     "How Springs Came First",
     "Epitaph. On Sir William Trumbull.",
     "From the Portuguese. \"Tu Mi Chamas\"",
@@ -63,11 +62,10 @@
     "Stella's Birthday March 13, 1719",
     "Psalm 144 part 3",
     "Mutability",
-    "Hope is the Thing with Feathers"
+    "Hope is the Thing with Feathers",
+    "Written After Swimming from Sestos to Abydos"
   ],
   "job_urls": [
-    "boeing|regional director se asia sales initiatives non executive",
-    "tallentire|managing director of transformation tallentire",
     "omronhealthcaresingaporepteltd|managing director",
     "visa|sr director head of products solutions singapore brunei",
     "bloomberg|apac regional director strategy engagement impact",
@@ -155,6 +153,8 @@
     "covergeniusptyltd|head of partnerships china platforms",
     "kerryconsultingpteltd|regional general manager apac",
     "unitedoverseasbanklimited|head of transformation united overseas bank",
-    "americanexpress|vice president general manager global merchant services singapore"
+    "americanexpress|vice president general manager global merchant services singapore",
+    "cmcmarkets|general manager",
+    "connectenergy|vp commercial marketing"
   ]
 }
