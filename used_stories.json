@@ -1,12 +1,5 @@
 {
   "story_titles": [
-    "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
-    "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-    "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-    "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
-    "🐱 Lost Cat Found Thanks to Tiny AirTag on Its Collar! 📡",
-    "🏙️ Watch Amsterdam Grow From a Tiny Village to a Huge City in 3D! 🗺️",
-    "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
     "Lebanon's Push to Disarm Hezbollah Spills Into Beirut's Streets",
     "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
     "North Korea and China pledged closer ties in Kim's first state visit",
@@ -19,10 +12,16 @@
     "Modi Reasserts Grip on Power in India After Months of Struggle",
     "Detention of Nigerian journalists under cyberstalking law prompts outrage",
     "🐾 This Sweet Dog Has Fostered Over 40 Kittens — And Loves Every Single One! 🐱",
-    "🪵 One Artist Spent 37 YEARS Building a San Francisco Marble Run Out of 105,000 Toothpicks! 🔮"
+    "🪵 One Artist Spent 37 YEARS Building a San Francisco Marble Run Out of 105,000 Toothpicks! 🔮",
+    "Five dead in serious incident at Russian nuclear centre, officials say",
+    "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "Nepal's Official Death Toll From Summer Floods Rises Past 5,000",
+    "Winner of Venezuela's 2024 Presidential Vote, Edmundo González, Returns Home",
+    "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+    "🌀 This 800-Year-Old Grass Maze in England Still Baffles Visitors Today! 🏰",
+    "🦜 This Rescued Macaw Has One Very Important Question About Soap Bubbles! 🫧"
   ],
   "quote_authors": [
-    "Gregory Bateson",
     "Carl Sagan",
     "Orson Welles",
     "Freeman Dyson",
@@ -41,10 +40,10 @@
     "Søren Kierkegaard",
     "Coco Chanel",
     "Stephen Jay Gould",
-    "Alfred Korzybski"
+    "Alfred Korzybski",
+    "Robert Anton Wilson"
   ],
   "poem_titles": [
-    "How Springs Came First",
     "Epitaph. On Sir William Trumbull.",
     "From the Portuguese. \"Tu Mi Chamas\"",
     "While Summer Suns O'er the Gay Prospect Play'd",
@@ -63,12 +62,10 @@
     "Psalm 144 part 3",
     "Mutability",
     "Hope is the Thing with Feathers",
-    "Written After Swimming from Sestos to Abydos"
+    "Written After Swimming from Sestos to Abydos",
+    "Full of Life, Now"
   ],
   "job_urls": [
-    "omronhealthcaresingaporepteltd|managing director",
-    "visa|sr director head of products solutions singapore brunei",
-    "bloomberg|apac regional director strategy engagement impact",
     "craneworldwidelogistics|regional director business development apac",
     "cocacolasingaporebeveragespteltd|senior director metals packaging apac",
     "inmyjet|apac commercial director growth partnerships",
@@ -155,6 +152,9 @@
     "unitedoverseasbanklimited|head of transformation united overseas bank",
     "americanexpress|vice president general manager global merchant services singapore",
     "cmcmarkets|general manager",
-    "connectenergy|vp commercial marketing"
+    "connectenergy|vp commercial marketing",
+    "checkpoint|asean regional director cybersecurity growth strategy",
+    "ipsintegratedprojectservicesllc|sea regional director growth and operations leader",
+    "nutanixinc|managing director md asean sales"
   ]
 }
