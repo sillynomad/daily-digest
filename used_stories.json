@@ -1,12 +1,5 @@
 {
   "story_titles": [
-    "Lebanon's Push to Disarm Hezbollah Spills Into Beirut's Streets",
-    "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-    "North Korea and China pledged closer ties in Kim's first state visit",
-    "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-    "🚢 This Dutch Museum Is Entirely Dedicated to Tiny Ships in Bottles! 🍾",
-    "🐱 Disneyland Has Secret Feral Cats — And the Stories About Them Are Wilder Than You Think! 🏰",
-    "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
     "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
     "Winner of Venezuela's 2024 Presidential Vote, Edmundo González, Will Return Home",
     "Modi Reasserts Grip on Power in India After Months of Struggle",
@@ -19,10 +12,16 @@
     "Winner of Venezuela's 2024 Presidential Vote, Edmundo González, Returns Home",
     "Detention of Nigerian journalists under cyberstalking law prompts outrage",
     "🌀 This 800-Year-Old Grass Maze in England Still Baffles Visitors Today! 🏰",
-    "🦜 This Rescued Macaw Has One Very Important Question About Soap Bubbles! 🫧"
+    "🦜 This Rescued Macaw Has One Very Important Question About Soap Bubbles! 🫧",
+    "Five killed in explosion at Russian nuclear centre, officials say",
+    "Kremlin Seizes on Implausible 'Transcript' to Block Europe From Ukraine Talks",
+    "Voters prepare to drop their marbles in 'uniquely Gambian' electoral process",
+    "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+    "🐸 Kermit the Frog Had a Bone to Pick With Johnny Carson in 1975! 🎤",
+    "✏️ 700 Million Pencils a Year — And It All Started in a Massachusetts Mine! 🪨"
   ],
   "quote_authors": [
-    "Carl Sagan",
     "Orson Welles",
     "Freeman Dyson",
     "Coco Chanel",
@@ -41,10 +40,10 @@
     "Coco Chanel",
     "Stephen Jay Gould",
     "Alfred Korzybski",
-    "Robert Anton Wilson"
+    "Robert Anton Wilson",
+    "Carl Sagan"
   ],
   "poem_titles": [
-    "Epitaph. On Sir William Trumbull.",
     "From the Portuguese. \"Tu Mi Chamas\"",
     "While Summer Suns O'er the Gay Prospect Play'd",
     "The Birch-Tree at Loschwitz",
@@ -63,10 +62,10 @@
     "Mutability",
     "Hope is the Thing with Feathers",
     "Written After Swimming from Sestos to Abydos",
-    "Full of Life, Now"
+    "Full of Life, Now",
+    "To Music, to Becalm a Sweet-Sick Youth"
   ],
   "job_urls": [
-    "craneworldwidelogistics|regional director business development apac",
     "cocacolasingaporebeveragespteltd|senior director metals packaging apac",
     "inmyjet|apac commercial director growth partnerships",
     "johnsonjohnson|sea general manager vision care",
@@ -155,6 +154,7 @@
     "connectenergy|vp commercial marketing",
     "checkpoint|asean regional director cybersecurity growth strategy",
     "ipsintegratedprojectservicesllc|sea regional director growth and operations leader",
-    "nutanixinc|managing director md asean sales"
+    "nutanixinc|managing director md asean sales",
+    "starchargeapac|country manager"
   ]
 }
