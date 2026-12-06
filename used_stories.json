@@ -1,12 +1,5 @@
 {
   "story_titles": [
-    "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-    "Winner of Venezuela's 2024 Presidential Vote, Edmundo González, Will Return Home",
-    "Modi Reasserts Grip on Power in India After Months of Struggle",
-    "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-    "🐾 This Sweet Dog Has Fostered Over 40 Kittens — And Loves Every Single One! 🐱",
-    "🪵 One Artist Spent 37 YEARS Building a San Francisco Marble Run Out of 105,000 Toothpicks! 🔮",
-    "Five dead in serious incident at Russian nuclear centre, officials say",
     "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
     "Nepal's Official Death Toll From Summer Floods Rises Past 5,000",
     "Winner of Venezuela's 2024 Presidential Vote, Edmundo González, Returns Home",
@@ -19,7 +12,14 @@
     "Ex-Trump adviser John Bolton jailed for mishandling classified material",
     "Detention of Nigerian journalists under cyberstalking law prompts outrage",
     "🐸 Kermit the Frog Had a Bone to Pick With Johnny Carson in 1975! 🎤",
-    "✏️ 700 Million Pencils a Year — And It All Started in a Massachusetts Mine! 🪨"
+    "✏️ 700 Million Pencils a Year — And It All Started in a Massachusetts Mine! 🪨",
+    "US military executes Fort Hood attacker by firing squad",
+    "Voters prepare to drop their marbles in 'uniquely Gambian' electoral process",
+    "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+    "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+    "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+    "🎨 This Designer 'Fixed' the Citi Logo — and Now It's a Hidden Heart! 💙",
+    "🎵 How Did a 23-Year-Old Write One of the Greatest Songs Ever? 🏖️"
   ],
   "quote_authors": [
     "Orson Welles",
@@ -44,7 +44,6 @@
     "Carl Sagan"
   ],
   "poem_titles": [
-    "From the Portuguese. \"Tu Mi Chamas\"",
     "While Summer Suns O'er the Gay Prospect Play'd",
     "The Birch-Tree at Loschwitz",
     "i carry your heart with me",
@@ -63,12 +62,10 @@
     "Hope is the Thing with Feathers",
     "Written After Swimming from Sestos to Abydos",
     "Full of Life, Now",
-    "To Music, to Becalm a Sweet-Sick Youth"
+    "To Music, to Becalm a Sweet-Sick Youth",
+    "Thanksgiving"
   ],
   "job_urls": [
-    "cocacolasingaporebeveragespteltd|senior director metals packaging apac",
-    "inmyjet|apac commercial director growth partnerships",
-    "johnsonjohnson|sea general manager vision care",
     "bjak|director business operations",
     "twilio|director supplier relations apac",
     "johnsonandjohnson|sea general manager vision care",
@@ -155,6 +152,9 @@
     "checkpoint|asean regional director cybersecurity growth strategy",
     "ipsintegratedprojectservicesllc|sea regional director growth and operations leader",
     "nutanixinc|managing director md asean sales",
-    "starchargeapac|country manager"
+    "starchargeapac|country manager",
+    "americanexpressinternationalinc|vice president general manager global merchant services singapore",
+    "lgelectronicssingaporepteltd|singapore managing director apac growth innovation",
+    "razerinc|singapore payments country manager lead growth strategy"
   ]
 }
