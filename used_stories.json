@@ -1,12 +1,5 @@
 {
   "story_titles": [
-    "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-    "Nepal's Official Death Toll From Summer Floods Rises Past 5,000",
-    "Winner of Venezuela's 2024 Presidential Vote, Edmundo González, Returns Home",
-    "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-    "🌀 This 800-Year-Old Grass Maze in England Still Baffles Visitors Today! 🏰",
-    "🦜 This Rescued Macaw Has One Very Important Question About Soap Bubbles! 🫧",
-    "Five killed in explosion at Russian nuclear centre, officials say",
     "Kremlin Seizes on Implausible 'Transcript' to Block Europe From Ukraine Talks",
     "Voters prepare to drop their marbles in 'uniquely Gambian' electoral process",
     "Ex-Trump adviser John Bolton jailed for mishandling classified material",
@@ -19,10 +12,16 @@
     "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
     "Detention of Nigerian journalists under cyberstalking law prompts outrage",
     "🎨 This Designer 'Fixed' the Citi Logo — and Now It's a Hidden Heart! 💙",
-    "🎵 How Did a 23-Year-Old Write One of the Greatest Songs Ever? 🏖️"
+    "🎵 How Did a 23-Year-Old Write One of the Greatest Songs Ever? 🏖️",
+    "Eisenkot says he's ready to form Israeli government",
+    "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "Yemen's Houthis Hit Saudi Skyscraper in Riyadh",
+    "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+    "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+    "🎸 This Musician Hid Playable Guitars All Over New York City! 🗽",
+    "🗺️ Atlas Obscura Just Revealed the 10 Coolest New Places on Earth for 2026! 🌍"
   ],
   "quote_authors": [
-    "Orson Welles",
     "Freeman Dyson",
     "Coco Chanel",
     "Stephen Jay Gould",
@@ -41,10 +40,10 @@
     "Stephen Jay Gould",
     "Alfred Korzybski",
     "Robert Anton Wilson",
-    "Carl Sagan"
+    "Carl Sagan",
+    "Wilhelm Reich"
   ],
   "poem_titles": [
-    "While Summer Suns O'er the Gay Prospect Play'd",
     "The Birch-Tree at Loschwitz",
     "i carry your heart with me",
     "i carry your heart with me",
@@ -63,11 +62,10 @@
     "Written After Swimming from Sestos to Abydos",
     "Full of Life, Now",
     "To Music, to Becalm a Sweet-Sick Youth",
-    "Thanksgiving"
+    "Thanksgiving",
+    "What Will They Do?"
   ],
   "job_urls": [
-    "bjak|director business operations",
-    "twilio|director supplier relations apac",
     "johnsonandjohnson|sea general manager vision care",
     "crocssingaporepteltd|director strategic projects apac",
     "deliveryheroapacptelimited|regional director local shops quick commerce",
@@ -155,6 +153,8 @@
     "starchargeapac|country manager",
     "americanexpressinternationalinc|vice president general manager global merchant services singapore",
     "lgelectronicssingaporepteltd|singapore managing director apac growth innovation",
-    "razerinc|singapore payments country manager lead growth strategy"
+    "razerinc|singapore payments country manager lead growth strategy",
+    "visainc|svp group country manager indonesia philippines vietnam myanmar cambodia ipvmc",
+    "braithwaitesteinerprettypteltd|head of apac region"
   ]
 }
