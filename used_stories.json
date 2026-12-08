@@ -1,12 +1,5 @@
 {
   "story_titles": [
-    "Kremlin Seizes on Implausible 'Transcript' to Block Europe From Ukraine Talks",
-    "Voters prepare to drop their marbles in 'uniquely Gambian' electoral process",
-    "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-    "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-    "🐸 Kermit the Frog Had a Bone to Pick With Johnny Carson in 1975! 🎤",
-    "✏️ 700 Million Pencils a Year — And It All Started in a Massachusetts Mine! 🪨",
-    "US military executes Fort Hood attacker by firing squad",
     "Voters prepare to drop their marbles in 'uniquely Gambian' electoral process",
     "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
     "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
@@ -19,10 +12,16 @@
     "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
     "Detention of Nigerian journalists under cyberstalking law prompts outrage",
     "🎸 This Musician Hid Playable Guitars All Over New York City! 🗽",
-    "🗺️ Atlas Obscura Just Revealed the 10 Coolest New Places on Earth for 2026! 🌍"
+    "🗺️ Atlas Obscura Just Revealed the 10 Coolest New Places on Earth for 2026! 🌍",
+    "Two years after Assad, optimism gives way to realism in Syria",
+    "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+    "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
+    "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+    "🍫 This Dutch Chocolatier Has a Secret Window Just for Boats! 🚤",
+    "🎄 Someone Turned 'Deck the Halls' Into a Heavy Metal Song — and It Works! 🤘"
   ],
   "quote_authors": [
-    "Freeman Dyson",
     "Coco Chanel",
     "Stephen Jay Gould",
     "H.P. Lovecraft",
@@ -41,10 +40,10 @@
     "Alfred Korzybski",
     "Robert Anton Wilson",
     "Carl Sagan",
-    "Wilhelm Reich"
+    "Wilhelm Reich",
+    "Nicholas Nassim Taleb"
   ],
   "poem_titles": [
-    "The Birch-Tree at Loschwitz",
     "i carry your heart with me",
     "i carry your heart with me",
     "Still I Rise",
@@ -63,12 +62,10 @@
     "Full of Life, Now",
     "To Music, to Becalm a Sweet-Sick Youth",
     "Thanksgiving",
-    "What Will They Do?"
+    "What Will They Do?",
+    "Sonnet XXXVIII: Oh Sigh"
   ],
   "job_urls": [
-    "johnsonandjohnson|sea general manager vision care",
-    "crocssingaporepteltd|director strategic projects apac",
-    "deliveryheroapacptelimited|regional director local shops quick commerce",
     "jjfamilyofcompanies|sea general manager vision care",
     "audiocodes|vp sales meeting insights asean",
     "ignitetalent|managing director insights agency",
@@ -155,6 +152,9 @@
     "lgelectronicssingaporepteltd|singapore managing director apac growth innovation",
     "razerinc|singapore payments country manager lead growth strategy",
     "visainc|svp group country manager indonesia philippines vietnam myanmar cambodia ipvmc",
-    "braithwaitesteinerprettypteltd|head of apac region"
+    "braithwaitesteinerprettypteltd|head of apac region",
+    "3119susesoftwaresolutionssingaporepteltd|general manager asean",
+    "tangspacsearchprivatelimited|managing director singapore growth transformation",
+    "pageexecutive|southeast asia managing director growth p l leadership"
   ]
 }
