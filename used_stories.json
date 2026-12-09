@@ -1,12 +1,5 @@
 {
   "story_titles": [
-    "Voters prepare to drop their marbles in 'uniquely Gambian' electoral process",
-    "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-    "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-    "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-    "🎨 This Designer 'Fixed' the Citi Logo — and Now It's a Hidden Heart! 💙",
-    "🎵 How Did a 23-Year-Old Write One of the Greatest Songs Ever? 🏖️",
-    "Eisenkot says he's ready to form Israeli government",
     "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
     "Yemen's Houthis Hit Saudi Skyscraper in Riyadh",
     "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
@@ -19,10 +12,16 @@
     "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
     "Detention of Nigerian journalists under cyberstalking law prompts outrage",
     "🍫 This Dutch Chocolatier Has a Secret Window Just for Boats! 🚤",
-    "🎄 Someone Turned 'Deck the Halls' Into a Heavy Metal Song — and It Works! 🤘"
+    "🎄 Someone Turned 'Deck the Halls' Into a Heavy Metal Song — and It Works! 🤘",
+    "Far right takes power in German state for first time since World War Two",
+    "World on borrowed time with AI safety, Microsoft warns",
+    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+    "Kenyan High Court Voids Health Deal With U.S.",
+    "🦫 This Groundhog Named Jeff Gets Homemade Apple Banana Burritos Every Day! 🌯",
+    "🎮 She Turned Her Boyfriend's Boring Errands Into a GTA VI Video Game! 🗺️"
   ],
   "quote_authors": [
-    "Coco Chanel",
     "Stephen Jay Gould",
     "H.P. Lovecraft",
     "Wangari Maathai",
@@ -41,10 +40,10 @@
     "Robert Anton Wilson",
     "Carl Sagan",
     "Wilhelm Reich",
-    "Nicholas Nassim Taleb"
+    "Nicholas Nassim Taleb",
+    "Martin Heidegger"
   ],
   "poem_titles": [
-    "i carry your heart with me",
     "i carry your heart with me",
     "Still I Rise",
     "Lines to a Reviewer",
@@ -63,12 +62,10 @@
     "To Music, to Becalm a Sweet-Sick Youth",
     "Thanksgiving",
     "What Will They Do?",
-    "Sonnet XXXVIII: Oh Sigh"
+    "Sonnet XXXVIII: Oh Sigh",
+    "On Retirement"
   ],
   "job_urls": [
-    "jjfamilyofcompanies|sea general manager vision care",
-    "audiocodes|vp sales meeting insights asean",
-    "ignitetalent|managing director insights agency",
     "adactioninteractive|general manager strategic partnerships sea",
     "magnetforensicsinc|country manager",
     "foodpanda|head of vendor strategy lifecycle health",
@@ -155,6 +152,9 @@
     "braithwaitesteinerprettypteltd|head of apac region",
     "3119susesoftwaresolutionssingaporepteltd|general manager asean",
     "tangspacsearchprivatelimited|managing director singapore growth transformation",
-    "pageexecutive|southeast asia managing director growth p l leadership"
+    "pageexecutive|southeast asia managing director growth p l leadership",
+    "profileexecutivesearch|general manager commercial global retail brand",
+    "mondigroup|asia pacific commercial director sales growth",
+    "nipponexpresspteltd|deputy managing director asean oceania"
   ]
 }
