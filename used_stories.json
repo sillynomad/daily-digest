@@ -1,12 +1,5 @@
 {
   "story_titles": [
-    "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-    "Yemen's Houthis Hit Saudi Skyscraper in Riyadh",
-    "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
-    "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-    "🎸 This Musician Hid Playable Guitars All Over New York City! 🗽",
-    "🗺️ Atlas Obscura Just Revealed the 10 Coolest New Places on Earth for 2026! 🌍",
-    "Two years after Assad, optimism gives way to realism in Syria",
     "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
     "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
     "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
@@ -19,10 +12,16 @@
     "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
     "Kenyan High Court Voids Health Deal With U.S.",
     "🦫 This Groundhog Named Jeff Gets Homemade Apple Banana Burritos Every Day! 🌯",
-    "🎮 She Turned Her Boyfriend's Boring Errands Into a GTA VI Video Game! 🗺️"
+    "🎮 She Turned Her Boyfriend's Boring Errands Into a GTA VI Video Game! 🗺️",
+    "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+    "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+    "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+    "UAE 'tried to bully' UN investigator over link to arms smuggled into Sudan",
+    "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
+    "🐐 Hungry Goats Throw the Best 'Undecorating' Party Ever! 🎄",
+    "🎮 Super Mario Bros. 2 Gets a Jazzy Makeover! 🎸"
   ],
   "quote_authors": [
-    "Stephen Jay Gould",
     "H.P. Lovecraft",
     "Wangari Maathai",
     "J.M. Barrie",
@@ -41,10 +40,10 @@
     "Carl Sagan",
     "Wilhelm Reich",
     "Nicholas Nassim Taleb",
-    "Martin Heidegger"
+    "Martin Heidegger",
+    "Douglas Adams"
   ],
   "poem_titles": [
-    "i carry your heart with me",
     "Still I Rise",
     "Lines to a Reviewer",
     "The Road Not Taken",
@@ -63,12 +62,10 @@
     "Thanksgiving",
     "What Will They Do?",
     "Sonnet XXXVIII: Oh Sigh",
-    "On Retirement"
+    "On Retirement",
+    "Epigram. From the French of Rulhières."
   ],
   "job_urls": [
-    "adactioninteractive|general manager strategic partnerships sea",
-    "magnetforensicsinc|country manager",
-    "foodpanda|head of vendor strategy lifecycle health",
     "wolarecruitmentpteltd|country general manager ai martech automotive",
     "oura|vice president of retail apac",
     "vatgroup|general manager sea singapore p l leader",
@@ -155,6 +152,9 @@
     "pageexecutive|southeast asia managing director growth p l leadership",
     "profileexecutivesearch|general manager commercial global retail brand",
     "mondigroup|asia pacific commercial director sales growth",
-    "nipponexpresspteltd|deputy managing director asean oceania"
+    "nipponexpresspteltd|deputy managing director asean oceania",
+    "suse|general manager asean",
+    "visainc|svp asia pacific payments growth market leader",
+    "stripe|head of global partnerships and startup and ecosystem product finance strategy"
   ]
 }
