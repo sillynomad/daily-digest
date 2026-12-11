@@ -1,12 +1,5 @@
 {
   "story_titles": [
-    "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
-    "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
-    "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-    "🍫 This Dutch Chocolatier Has a Secret Window Just for Boats! 🚤",
-    "🎄 Someone Turned 'Deck the Halls' Into a Heavy Metal Song — and It Works! 🤘",
-    "Far right takes power in German state for first time since World War Two",
     "World on borrowed time with AI safety, Microsoft warns",
     "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
     "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
@@ -19,10 +12,16 @@
     "UAE 'tried to bully' UN investigator over link to arms smuggled into Sudan",
     "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
     "🐐 Hungry Goats Throw the Best 'Undecorating' Party Ever! 🎄",
-    "🎮 Super Mario Bros. 2 Gets a Jazzy Makeover! 🎸"
+    "🎮 Super Mario Bros. 2 Gets a Jazzy Makeover! 🎸",
+    "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "Xi's Trump Card: Play Nice With the President and Tune Out Washington",
+    "Who Are the Leaders of Germany's 1st Far-Right State Government Since 1945?",
+    "Home Office bans all Eritreans from visiting UK in unprecedented move",
+    "Weaponisation of hunger in Sudan war is 'affront to humanity', says UK minister",
+    "🎸 Banjo Legend Béla Fleck Gives 'Tom and Jerry' a Live Musical Makeover! 🥁",
+    "🧩 Mystery Solved! A Pixar Artist Finally Reveals Where All Those Missing Puzzle Pieces Go! 🎬"
   ],
   "quote_authors": [
-    "H.P. Lovecraft",
     "Wangari Maathai",
     "J.M. Barrie",
     "Bertrand Russell",
@@ -41,10 +40,10 @@
     "Wilhelm Reich",
     "Nicholas Nassim Taleb",
     "Martin Heidegger",
-    "Douglas Adams"
+    "Douglas Adams",
+    "Anne Morrow Lindbergh"
   ],
   "poem_titles": [
-    "Still I Rise",
     "Lines to a Reviewer",
     "The Road Not Taken",
     "i carry your heart with me",
@@ -63,12 +62,10 @@
     "What Will They Do?",
     "Sonnet XXXVIII: Oh Sigh",
     "On Retirement",
-    "Epigram. From the French of Rulhières."
+    "Epigram. From the French of Rulhières.",
+    "The Lily"
   ],
   "job_urls": [
-    "wolarecruitmentpteltd|country general manager ai martech automotive",
-    "oura|vice president of retail apac",
-    "vatgroup|general manager sea singapore p l leader",
     "ignitetalent|apac insights growth managing director",
     "airbus|satair managing director ho region and commercial support aspac",
     "hays|head of partnerships relationship management hays",
@@ -155,6 +152,9 @@
     "nipponexpresspteltd|deputy managing director asean oceania",
     "suse|general manager asean",
     "visainc|svp asia pacific payments growth market leader",
-    "stripe|head of global partnerships and startup and ecosystem product finance strategy"
+    "stripe|head of global partnerships and startup and ecosystem product finance strategy",
+    "hrsource|general manager southeast asia oceania luxury fashion",
+    "susellc|general manager asean",
+    "barringtonjames|commercial director diagnostics"
   ]
 }
