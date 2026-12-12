@@ -1,12 +1,5 @@
 {
   "story_titles": [
-    "World on borrowed time with AI safety, Microsoft warns",
-    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-    "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
-    "Kenyan High Court Voids Health Deal With U.S.",
-    "🦫 This Groundhog Named Jeff Gets Homemade Apple Banana Burritos Every Day! 🌯",
-    "🎮 She Turned Her Boyfriend's Boring Errands Into a GTA VI Video Game! 🗺️",
-    "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
     "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
     "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
     "UAE 'tried to bully' UN investigator over link to arms smuggled into Sudan",
@@ -19,7 +12,14 @@
     "Home Office bans all Eritreans from visiting UK in unprecedented move",
     "Weaponisation of hunger in Sudan war is 'affront to humanity', says UK minister",
     "🎸 Banjo Legend Béla Fleck Gives 'Tom and Jerry' a Live Musical Makeover! 🥁",
-    "🧩 Mystery Solved! A Pixar Artist Finally Reveals Where All Those Missing Puzzle Pieces Go! 🎬"
+    "🧩 Mystery Solved! A Pixar Artist Finally Reveals Where All Those Missing Puzzle Pieces Go! 🎬",
+    "Live Updates: Fatal Blasts Rip Through Serbian Explosives Plant",
+    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+    "Home Office bans all Eritreans from visiting UK in unprecedented move",
+    "Weaponisation of hunger in Sudan war is 'affront to humanity', says UK minister",
+    "🍜 Soba Noodles on a Conveyor Belt? Yes Please! 🎡",
+    "🎅 That Iconic Santa Hat Has a Wilder History Than You Think! 🎩"
   ],
   "quote_authors": [
     "Wangari Maathai",
@@ -44,7 +44,6 @@
     "Anne Morrow Lindbergh"
   ],
   "poem_titles": [
-    "Lines to a Reviewer",
     "The Road Not Taken",
     "i carry your heart with me",
     "A Poison Tree",
@@ -63,12 +62,10 @@
     "Sonnet XXXVIII: Oh Sigh",
     "On Retirement",
     "Epigram. From the French of Rulhières.",
-    "The Lily"
+    "The Lily",
+    "Still I Rise"
   ],
   "job_urls": [
-    "ignitetalent|apac insights growth managing director",
-    "airbus|satair managing director ho region and commercial support aspac",
-    "hays|head of partnerships relationship management hays",
     "spglobal|senior commercial director asean",
     "cocacola|plant general manager singapore",
     "mastercard|director fraud decisioning solutions regional product management",
@@ -155,6 +152,9 @@
     "stripe|head of global partnerships and startup and ecosystem product finance strategy",
     "hrsource|general manager southeast asia oceania luxury fashion",
     "susellc|general manager asean",
-    "barringtonjames|commercial director diagnostics"
+    "barringtonjames|commercial director diagnostics",
+    "equinixcanadaltd|director commercial management",
+    "bulgari|regional commercial director asia pacific domestic markets",
+    "mitsubishiufjfinancialgroup|managing director japanese client sales department asia"
   ]
 }
